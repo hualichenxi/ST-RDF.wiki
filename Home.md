@@ -3,7 +3,6 @@
 1. Large-scale spatial-temporal Streaming semantic processing model/engines for IOT/semantic sensors
 
 ### Publishing Targets:
-               Con                                         Deadline                      Notification
 1. International Semantic Web Conference	            5月初	                     7月初
 2. International Conference on Semantic Web and Web Services	June 5	                    June 14
 3. IEEE/WIC/ACM International Conference on Web Intelligence and Intelligent Agent Technology	Apr 15	7月初
