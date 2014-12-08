@@ -3,7 +3,6 @@
 1. Large-scale spatial-temporal Streaming semantic processing model/engines for IOT/semantic sensors
 
 ### Publishing Targets:
-
                Con                                         Deadline                      Notification
 1. International Semantic Web Conference	            5月初	                     7月初
 2. International Conference on Semantic Web and Web Services	June 5	                    June 14
@@ -17,11 +16,12 @@
 
 # Overview
 ## Motivation
+Nowadays, sensors(mobiles), with the annotations of spatial and temporal, are rapidly becoming ubiquitous and may be found everywhere. These Data comes from different geographical locations and across multiple channels, Managing this explosion of high velocity dynamic data. Semantically enriched sensor networks, along with the background knowledge base, will create a connected(万联网) network, which have millions of people, objects and 'things' connecting with each other is changing the way organizations and consumers interact with each other and the environment around them. Thus a scalable streaming st semantic processing engine is crucial for all kinds of application scenarios.   
+
 ## Major Contributions
-### 1. (Use a short sentence)
-Detailed descriptions.
-### 2. 
-### 3.
+### 1. We propose a elastic and scalable framework.
+### 2. We give corresponding formal definitions and identify several typical application scenarios
+### 3. We evaluate our system.
 # Problems Specification
 <Describe the problem using formal definitions>
 
@@ -43,6 +43,12 @@ Detailed descriptions.
 ### Results
 
 # Literature Survey & Related Work
+1. A Native and Adaptive Approach for Unified Processing of Linked Streams and Linked Data
+2. C-SPARQL: A CONTINUOUS QUERY LANGUAGE FOR RDF DATA STREAMS
+3. Strabon: A Semantic Geospatial DBMS
+4. Deep integration of spatial query processing into native RDF triple stores
+Andreas
+
 ## (Sub domain 1)
 1. (Article title): what has been done? what's the difference between their work and yours? 
 2. 
