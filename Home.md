@@ -19,7 +19,7 @@
 Nowadays, sensors(mobiles), with the annotations of spatial and temporal, are rapidly becoming ubiquitous and may be found everywhere. These Data comes from different geographical locations and across multiple channels, Managing this explosion of high velocity dynamic data. Semantically enriched sensor networks, along with the background knowledge base, will create a connected(万联网) network, which have millions of people, objects and 'things' connecting with each other is changing the way organizations and consumers interact with each other and the environment around them. Thus a scalable streaming st semantic processing engine is crucial for all kinds of application scenarios.   
 
 ## Major Contributions
-### 1. We propose a elastic and scalable framework.
+### 1. We propose a elastic and scalable framework for processing large-scale real-time spatial-temporal data.
 ### 2. We give corresponding formal definitions and identify several typical application scenarios
 ### 3. We evaluate our system.
 # Problems Specification
@@ -45,7 +45,7 @@ VS. Streaming RDF Stores(CSparql、CQELS...)
 ### Results
  
 ## Experiment 3
-Unique spatial-temporal applications
+Combined spatial-temporal applications
 ### Goal
 ### Design
 ### Results
