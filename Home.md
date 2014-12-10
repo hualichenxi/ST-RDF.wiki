@@ -1,6 +1,6 @@
 # Basic Info
 ### Candidate Titles:
-1. Large-scale spatial-temporal Streaming semantic processing model/engines for IOT/semantic sensors
+1. Large-scale real-time semantic spatial-temporal data processing model/engines for IOT/semantic sensors
 
 ### Publishing Targets:
                Con                                         Deadline                      Notification
