@@ -15,6 +15,7 @@
 
 
 
+
 3.  the choice of open-source systems? Spark(streaming + scalability)+ ?
   
   Hbase(no streaming + no spatial + widely-used)
