@@ -1,7 +1,7 @@
 1. The overall problem definition and processing framework:
 
 
-2. identify some potential applications, such as (自动停车服务、自动导航服务) . 应用必须具有实时性和空间性
+2. identify some potential applications, such as (自动停车服务、自动导航服务、（区域）紧急事件监控) . 应用必须具有实时性和空间性
 自动停车服务：
 
  Stream1: ?car hasGeo ?cGeo
