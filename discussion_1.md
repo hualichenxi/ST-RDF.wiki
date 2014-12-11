@@ -21,6 +21,8 @@
   Cassandra(streaming + no spatial)
   ...
 
+4. 工程性比较强，Academic thinking比较弱
+
 
 
 
