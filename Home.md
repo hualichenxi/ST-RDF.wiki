@@ -35,7 +35,7 @@ At last, applying the semantic query and reasoning technologies can help us anal
 
 However, considering the another two characteristics of IOT data: dynamics and scale, current Semantic Web still exists many limitations:   
 
- 
+In fact, the overall architecture of SWeT can be summarized in figure 1, which including machine layer, communication layer, semantic 
 
 ## Major Contributions
 ### 1. We propose a elastic and scalable framework for processing large-scale real-time spatial-temporal data.
