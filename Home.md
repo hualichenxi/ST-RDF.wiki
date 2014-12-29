@@ -1,6 +1,6 @@
 # Basic Info
 ### Candidate Titles:
-1. Large-scale real-time semantic spatial-temporal data processing model/engines for IOT/semantic sensors
+1. Large-scale real-time semantic spatial-temporal data processing model/engines for semantic web of everything(SWoE)
 
 ### Publishing Targets:
                Con                                         Deadline                      Notification
@@ -16,7 +16,7 @@
 
 # Overview
 ## Motivation
-第一段：数据采集发展（M2M）->许多传感器连接在一起或者web(列个数据)->这产生了大量的、动态的、结构各异和空间异构的数据（列个数据），除此之外，许多应用还需要额外的一些背景数据的支持（例如道路、地理等数据）-> Internet of everything
+第一段：数据采集发展（M2M）->许多传感器连接在一起或者web(列个数据)->这产生了大量的、动态的、结构各异和空间异构的数据（列个数据），除了传统的物理传感器之外，许多社交的传感器数据也十分有用，这可以统称为social sensor，除此之外，许多应用还需要额外的一些背景数据的支持（例如道路、地理等数据）-> Internet of everything
 因此，this poses great challenges to 这些数据的集成和处理产生了极大的挑战。
 
 第二段：Semantic web对于IOT十分重要 -> 一方面提供标准的词汇和本体来无缝的集成这些大数据（linked sensor network）， semantic web of thing(everything)->另一方面，提供了查询与推理多种方法帮助处理这些数据。
