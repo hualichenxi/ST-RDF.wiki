@@ -43,6 +43,12 @@ In fact, the overall architecture of SWeT can be summarized in figure 1, which i
 ### 3. We evaluate our system.
 # Problems Specification
 <Describe the problem using formal definitions>
+Given a static background knowledge K(b) and set of real-time sensor data(both social and physical sensors) that comes from the heterogeneous environment, denoted as D(st)k, s represents the spatial location, t is the temporal notation, k represents the ids of the different sensors in a certain spatial location.   
+
+Other definitions:
+Window:
+Valid Window:
+
 
 # Approach & Solution
 ## General Description
