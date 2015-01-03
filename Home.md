@@ -61,7 +61,13 @@ Valid Window:
 Compare the spatial performance of ST-RDF with other spatial RDF systems. 
 
 ### Goal
+1. show the advantages of our spatial optimization strategies(naive system)
+2. show the performance advantages of our system  
+3. show the performance for different spatial operations
 ### Design
+compared systems: Strabon、Parliament、spatial-rdf3x、naive system
+data sets: refer to Strabon
+queries: stSPARQL+spatial-rdf3x
 ### Results
 
 ## Experiment 2
