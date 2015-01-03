@@ -1,0 +1,58 @@
+/* Q1 */
+SELECT ?poi WHERE { ?poi <http://linkedgeodata.org/ontology/hasCity> "Rotterdam" .
+}
+
+/* Q2 */ SELECT ?poiName WHERE { 
+?poi <http://linkedgeodata.org/ontology/hasCity> "Rotterdam" . 
+?poi a <http://linkedgeodata.org/ontology/Amenity> . 
+?poi <http://www.w3.org/2000/01/rdf-schema#label> ?poiName .
+}
+
+/* Q3 */ SELECT ?attractionLabel WHERE { 
+?waterCourse <http://teleios.di.uoa.gr/ontologies/noaOntology.owl#hasLandUse>
+<http://teleios.di.uoa.gr/ontologies/noaOntology.owl#waterCourses> . ?waterCourse a <http://teleios.di.uoa.gr/ontologies/noaOntology.owl#Area> . ?waterCourse
+<http://teleios.di.uoa.gr/ontologies/noaOntology.owl#hasGeometry> ?courseGeo .
+?attractionInDanger a <http://linkedgeodata.org/ontology/Hotel> . ?attractionInDanger <http://www.w3.org/2000/01/rdf-schema#label> ?attractionLabel . ?attractionInDanger <http://www.w3.org/2003/01/geo/wgs84_pos#geometry> ?attractionGeo .
+FILTER(
+<http://strdf.di.uoa.gr/ontology#overlap>( <http://strdf.di.uoa.gr/ontology#buffer>(?courseGeo, 0.5),
+?attractionGeo ))
+) }
+
+/* Q4 */ SELECT ?hospitalName WHERE { ?hospital a <http://linkedgeodata.org/ontology/Hospital> . ?hospital <http://www.w3.org/2000/01/rdf-schema#label> ?hospitalName . ?hospital <http://www.w3.org/2003/01/geo/wgs84_pos#geometry> ?hospitalGeo .
+FILTER(
+<http://strdf.di.uoa.gr/ontology#contains>( <http://strdf.di.uoa.gr/ontology#buffer>("POINT(23.72873 37.97205)"^^<http://strdf.di.uoa.gr/ontology#WKT>, 0.0572
+), ?hospitalGeo) ) .}
+
+/* Q5 */ SELECT ?poiName WHERE { ?poi a <http://linkedgeodata.org/ontology/Amenity> . ?poi <http://www.w3.org/2000/01/rdf-schema#label> ?poiName . ?poi <http://www.w3.org/2003/01/geo/wgs84_pos#geometry> ?poiGeo.
+} FILTER (
+<http://strdf.di.uoa.gr/ontology#inside>( ?poiGeo, "POLYGON ((
+3.9111328125 51.7401123046875, 3.9111328125 52.05322265625, 4.6087646484375 52.05322265625, 4.6087646484375 51.7401123046875, 3.9111328125 51.7401123046875
+))"^^<http://strdf.di.uoa.gr/ontology#WKT>) )}
+
+/* Q6 */
+SELECT ?capital ?pier WHERE { ?country a <http://dbpedia.org/ontology/Country> . ?country <http://dbpedia.org/property/capital> ?capital_label . ?capital <http://www.w3.org/2000/01/rdf-schema#label> ?capital_label . ?capitalGeoNames <http://www.w3.org/2002/07/owl#sameAs> ?capital . ?capitalGeoNames
+<http://teleios.di.uoa.gr/ontologies/noaOntology.owl#hasGeography> ?capitalGeo .
+OPTIONAL { ?pier a <http://linkedgeodata.org/ontology/Pier> . ?pier <http://www.w3.org/2003/01/geo/wgs84_pos#geometry> ?pierGeo .
+} } FILTER(
+<http://strdf.di.uoa.gr/ontology#overlap>(
+<http://strdf.di.uoa.gr/ontology#buffer>(?capitalGeo,3.7), ?pierGeo
+)
+)
+}
+}
+
+/* Q7 */ SELECT ?label WHERE { ?poi <http://www.w3.org/2003/01/geo/wgs84_pos#geometry> ?poiGeo .
+?poi <http://www.w3.org/2000/01/rdf-schema#label> ?label . ?poi a <http://linkedgeodata.org/ontology/Amenity> . <http://www.gadm.org/ontology#LUXEMBOURG> <http://www.gadm.org/ontology#hasGeometry> ?luxGeo .
+}FILTER(
+<http://strdf.di.uoa.gr/ontology#inside>(?poiGeo, ?luxGeo)
+) .}
+
+/* Q8 */
+SELECT ?sensor ?place WHERE { ?place a <http://linkedgeodata.org/ontology/NaturalWood> . ?place <http://www.w3.org/2003/01/geo/wgs84_pos#geometry> ?placeGeo. ?sensorSystem <http://purl.oclc.org/NET/ssnx/ssn#hasSubSystem> ?sensor . ?sensorsDeployment <http://purl.oclc.org/NET/ssnx/ssn#deployedSystem> ?sensorSystem .
+?sensorsDeployment <http://purl.oclc.org/NET/ssnx/ssn#deployedOnPlatform> ?sensorPlatform .
+?sensorPlatform <http://www.loa-cnr.it/ontologies/DUL.owl#hasLocation> ?spaceRegion . ?spaceRegion <http://dbpedia.org/property/hasGeometry> ?sensorsGeo . ?areaOfInterest
+<http://teleios.di.uoa.gr/ontologies/noaOntology.owl#hasGeography> ?areaGeo .
+?areaOfInterest <http://www.geonames.org/ontology#name> "London" . FILTER(
+<http://strdf.di.uoa.gr/ontology#inside>( ?sensorsGeo, <http://strdf.di.uoa.gr/ontology#buffer>(?areaGeo,1.6)
+) ) .
+}

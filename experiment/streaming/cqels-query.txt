@@ -1,0 +1,40 @@
+/* Q1 */
+SELECT ?locName ?locDesc 
+FROM NAMED <http://deri.org/floorplan/> WHERE { 
+STREAM <http://deri.org/streams/rfid> [NOW] {?person lv:detectedAt ?loc}
+GRAPH <http://deri.org/floorplan/> {?loc lv:name ?locName. ?loc lv:desc ?locDesc} ?person foaf:name ¡®¡®$Name$¡¯¡¯. }
+
+/* Q2 */
+CONSTRUCT {?person1 lv:reachable ?person2} 
+FROM NAMED <http://deri.org/floorplan/> 
+WHERE { 
+STREAM <http://deri.org/streams/rfid> [NOW] {?person1 lv:detectedAt ?loc1}
+STREAM <http://deri.org/streams/rfid> [RANGE 3s] {?person2 lv:detectedAt ?loc2} GRAPH <http://deri.org/floorplan/> {?loc1 lv:connected ?loc2} }
+
+/* Q3 */
+SELECT ?coAuthName 
+FROM NAMED <http://deri.org/floorplan/> 
+WHERE { 
+STREAM <http://deri.org/streams/rfid> [TRIPLES 1] {?auth lv:detectedAt ?loc}
+STREAM <http://deri.org/streams/rfid> [RANGE 5s] {?coAuth lv:detectedAt ?loc} 
+{ ?paper dc:creator ?auth. ?paper dc:creator ?coAuth. 
+?auth foaf:name ¡®¡®$Name$¡¯¡¯. ?coAuth foaf:name ?coAuthorName} 
+FILTER (?auth != ?coAuth) }
+
+/* Q4 */
+SELECT ?editorName 
+WHERE { 
+STREAM <http://deri.org/streams/rfid> [TRIPLES 1] {?auth lv:detectedAt ?loc1}
+STREAM <http://deri.org/streams/rfid> [RANGE 15s] {?editor lv:detectedAt ?loc2} GRAPH <http://deri.org/floorplan/> {?loc1 lv:connected ?loc2}
+?paper dc:creator ?auth. ?paper dcterms:partOf ?proceeding.
+?proceeding swrc:editor ?editor. ?editor foaf:name ?editorName.
+?auth foaf:name ¡®¡®$Name$¡¯¡¯ }
+
+/* Q5 */
+SELECT ?loc2 ?locName count(distinct ?coAuth) as ?noCoAuths 
+FROM NAMED <http://deri.org/floorplan/> 
+WHERE { 
+STREAM <http://deri.org/streams/rfid> [TRIPLES 1] {?auth lv:detectedAt ?loc1}
+STREAM <http://deri.org/streams/rfid> [RANGE 30s] {?coAuth lv:detectedAt ?loc2} GRAPH <http://deri.org/floorplan/> {?loc2 lv:name ?locName. loc2 lv:connected ?loc1} {?paper dc:creator ?auth. ?paper dc:creator ?coAuth. ?auth foaf:name ¡®¡®$Name$¡¯¡¯} 
+FILTER (?auth != ?coAuth)} 
+GROUP BY ?loc2 ?locName
