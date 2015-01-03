@@ -16,14 +16,6 @@
 
 # Overview
 ## Motivation
-第一段：数据采集发展（M2M）->许多传感器连接在一起或者web(列个数据)->这产生了大量的、动态的、结构各异和空间异构的数据（列个数据），除了传统的物理传感器之外，许多社交的传感器数据也十分有用，这可以统称为social sensor，除此之外，许多应用还需要额外的一些背景数据的支持（例如道路、地理等数据）-> Internet of everything
-因此，this poses great challenges to 这些数据的集成和处理产生了极大的挑战。
-
-第二段：Semantic web对于IOT十分重要 -> 一方面提供标准的词汇和本体来无缝的集成这些大数据（linked sensor network）， semantic web of thing(everything)->另一方面，提供了查询与推理多种方法帮助处理这些数据。
-
-第三段： However，considering the characteristics of IOT data，很大一部分数据和应用都是spatial-temporal related和数据量很大的（例如） ->尽管semantic web 研究人员提出了一些方法，比如csparql cqels以及OGC提出的geosparql和欧盟的strabon， 但面对着这部分数据时，传统的语义技术本身还存在着一些限制，例如对大规模实时空间数据的查询与推理支持等等。
-
-第四段： In fact,处理IOT数据的结构包含机器层、语义中间层、数据层、应用层等等。从语义方面的视角来说，（semantic oriented 将前面2个图合并起来，参考下m2m），按照时间维度，数据的来源主要包括流式数据和静态数据，按照空间维度，数据分为空间实体和非空间实体（spatial objects）
 
 With the advances in sensor data collection and communication technologies, such as pervasive and embedded devices, RFID Technology and M2M paradigm have lead to a large number of connected smart devices along with the web and continuously transmit their data over time.  It is estimated that there will be around 25 billion devices connected to the Internet by 2015 and 50 billion by 2020 (Evans, 2011). Such a stunning number of highly distributed and heterogeneous devices will generate massive, dynamic, various, and highly-heterogeneous data. Besides, other large-scale background data also needs to be used to support all kinds of applications. This poses great challenges to the integration, process and analysis of data.  
 
@@ -44,7 +36,9 @@ In fact, the overall architecture of SWeT can be summarized in figure 1, which i
 # Problems Specification
 <Describe the problem using formal definitions>
 Given a static background knowledge K(b) and set of real-time sensor data(both social and physical sensors) that comes from the heterogeneous environment, denoted as D(st)k, s represents the spatial location, t is the temporal notation, k represents the ids of the different sensors in a certain spatial location.   
+
 ![data model from the semantic perspective](https://raw.githubusercontent.com/wiki/hualichenxi/ST-RDF/images/data%20model%20from%20the%20semantic%20perspective.png)
+
 Other definitions:
 Window:
 Valid Window:
@@ -64,22 +58,38 @@ Compare the spatial performance of ST-RDF with other spatial RDF systems.
 1. show the advantages of our spatial optimization strategies(naive system)
 2. show the performance advantages of our system  
 3. show the performance for different spatial operations
+
 ### Design
-compared systems: Strabon、Parliament、spatial-rdf3x、naive system
-data sets: refer to Strabon
-queries: stSPARQL+spatial-rdf3x
+1. compared systems: Strabon、Parliament、spatial-rdf3x、naive system
+2. data sets: refer to Strabon
+3. queries: stSPARQL+spatial-rdf3x
+
 ### Results
 
 ## Experiment 2
-VS. Streaming RDF Stores(CSparql、CQELS...)
+Compare the streaming performance of ST-RDF with other streaming RDF systems and show the throughput and scalability. 
+
 ### Goal
+1. show the advantages of our streaming optimization strategies(naive system)
+2. show the performance advantages of our system  
+3. show the performance for window joins of different sizes
+4. show the scalability for increasing nodes
+
 ### Design
+1. compared systems: CQELS、E-CQELS、C-SPARQL、 ETALIS
+2. data sets: refer to CQELS
+3. queries: refer to CQELS
 ### Results
  
 ## Experiment 3
-Combined spatial-temporal applications
+design combined spatial-temporal applications, including query, reasoning and computations.
 ### Goal
+show some common scenarios for spatial-temporal involved applications.
 ### Design
+1. automatic parking(Smart city)
+2. (Healthy)
+3. (Smart Home)
+4.(Environment)
 ### Results
 
 # Literature Survey & Related Work
