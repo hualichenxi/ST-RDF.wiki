@@ -35,13 +35,19 @@ In fact, the overall architecture of SWeT can be summarized in figure 1, which i
 ### 3. We evaluate our system.
 # Problems Specification
 <Describe the problem using formal definitions>
-Given a static background knowledge K(b) and set of real-time sensor data(both social and physical sensors) that comes from the heterogeneous environment, denoted as D(st)k, s represents the spatial location, t is the temporal notation, k represents the ids of the different sensors in a certain spatial location.   
+Given a background knowledge B and a set of real-time sensor data that comes from the heterogeneous environment, denoted as D(st)k, s represents the spatial location, t is the temporal notation, k represents the ids of the different sensors in a certain spatial location.   
 
 ![data model from the semantic perspective](https://raw.githubusercontent.com/wiki/hualichenxi/ST-RDF/images/data%20model%20from%20the%20semantic%20perspective.png)
 
 Other definitions:
+
 Window:
+
+Sliding Window:
+
 Valid Window:
+
+Computing Window:
 
 
 # Approach & Solution
