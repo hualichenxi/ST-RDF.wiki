@@ -3,8 +3,11 @@ Compare the streaming performance of ST-RDF with other streaming RDF systems and
 
 ### Goal
 1. show the advantages of our streaming optimization strategies compared to naive system
-   -cache optimization
-   -query plan
+  
+ -cache optimization
+ 
+ -query plan
+
 2. show the performance advantages of our system  
 3. show the performance for window joins of different sizes
 4. show the scalability for increasing nodes
