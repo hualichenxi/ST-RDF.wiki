@@ -2,15 +2,14 @@
 Compare the streaming performance of ST-RDF with other streaming RDF systems and show the throughput and scalability. 
 
 ### Goal
-1. show the advantages of our streaming optimization strategies compared to naive system
+1. show the performance advantages of our streaming optimization strategies compared to naive system, CQELS, CPARQL and ETALIS.
   
  -cache optimization
  
  -query plan
 
-2. show the performance advantages of our system  
-3. show the performance for window joins of different sizes
-4. show the scalability for increasing nodes
+2. show the performance for window joins of different sizes(query)
+3. show the scalability for increasing nodes
 
 ### Design
 ####Scenario
@@ -21,17 +20,17 @@ Query 2(Q2): Notify two people when they can reach each other from two different
 Query 3(Q3): Notify an author of his co-authors who have been in his current location during the last 5 seconds,
 Query 4(Q4): Notify an author of the editors that edit a paper of him and have been in a nearby location in the last 15 seconds,
 Query 5(Q5): Count the number of co-authors appearing in nearby locations in the last 30 seconds, grouped by locations.
-These queries are represented in the syntax of CQELS language at http://code.google.com/p/cqels/wiki/CQELS_language.
 
-Guidelines for how to run experiment queries on CQELS,C-SPARQL and ETALIS can be founded at :
-
+related references can be founded at
 CQELS http://code.google.com/p/cqels/wiki/CQELS_engine
 CSPARQL http://code.google.com/p/cqels/wiki/CSPARQL_Engine
 ETALIS http://code.google.com/p/cqels/wiki/ETALIS
 We have performed the following three types of experiments:
 
 Single query : For each of the Q1, Q3, Q4 and Q5 templates we generate 10 different query instances. For query template Q2, since it has no constants, we create one instance only. Then we run each instance at a time and compute the average query execution time.
+
 Varying size of the DBLP dataset : We do the same experiment as in "Single Query" but varying the numbers of triples of the DBLP dataset, ranging from 104 to 107 triples. We do not include Q2 in this experiment, since it does not involved DBLP dataset.
+
 Multiple queries: For query templates Q1, Q3 and Q4, we register 2M query instances at the same time, with 0<=M<=10, and execute them in parallel.
 In experiments Single query and Multiple queries, the numbers of triples from DBLP is fixed to 105.
 
