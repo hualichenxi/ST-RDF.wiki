@@ -1,4 +1,4 @@
-## Experiment 2
+## Experiment 1
 Compare the streaming performance of ST-RDF with other streaming RDF systems and show the throughput and scalability. 
 
 ### Goal
