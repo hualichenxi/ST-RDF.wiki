@@ -19,6 +19,7 @@ We have will perform the following two types of experiments:
 
 datasets:
 1. YAGO2
+
 2. LinkedGeoData
 
 ### Results
