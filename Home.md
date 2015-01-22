@@ -1,6 +1,6 @@
 # Basic Info
 ### Candidate Titles:
-1. Large-scale real-time semantic spatial-temporal data processing model/engines for semantic web of everything(SWoE)
+1. Elastic real-time semantic spatial-temporal data processing model/engines for M2M
 
 ### Publishing Targets:
                Con                                         Deadline                      Notification
