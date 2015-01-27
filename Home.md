@@ -1,6 +1,6 @@
 # Basic Info
 ### Candidate Titles:
-1. Elastic real-time semantic spatial-temporal data processing model/engines for M2M
+1. Efficient semantic processing engines for M2M applications
 
 ### Publishing Targets:
                Con                                         Deadline                      Notification
