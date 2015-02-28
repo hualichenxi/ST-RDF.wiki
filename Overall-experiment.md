@@ -2,10 +2,47 @@
 
 
 ## Queries
-1. query the taxies/bus/people/friends within a region
+1. query the taxies(bus、people、friends) within a region
 
 2. query the average of AQI/PM2.5 within a region
 
 3. query the taxies/friends near a people 
 
 4. query the parks/res near a people
+
+
+Query1:
+Select ?t where {
+?t type "taxi(bus、people、friends)"
+Stream: ?t hasGeo ?g[T1]
+Filter Within(?g, Polygon)
+}
+
+Query2:
+Select Average(?t) where {
+?t hasGeo ?g
+?t type "PM2.5/AQI"
+Stream: ?t hasValue ?v[T1]
+Filter Within(?g, Polygon)
+}
+
+
+Query3:
+Select ?t where {
+?p name "Jack"
+?t type "taxi"
+Stream1: ?p hasGeo ?g1[T1]
+Stream2: ?t hasGeo ?g2[T2]
+Filter Distance(?g1, ?g2)<"2km"
+}
+
+
+Query4:
+Select ?park where {
+?people name "Jack"
+?park type "park"
+?park hasGeo ?g1
+Stream: ?people hasGeo ?g2[T1]
+Filter Distance(?g1, ?g2)<"1km"
+}
+
