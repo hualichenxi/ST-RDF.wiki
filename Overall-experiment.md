@@ -10,6 +10,7 @@
 
 4. query the parks/res near a people
 
+5. query the parking lots near a car
 
 Query1:
 
@@ -71,4 +72,27 @@ Stream: ?people hasGeo ?g2[T1]
 Filter Distance(?g1, ?g2)<"1km"
 
 }
+
+
+Query5:
+
+Select ?p where {
+
+?car hasID "001"  
+
+?p type "park"
+
+?p hasGeo ?g1
+
+Stream1: ?car hasGeo ?g2[T1]
+
+Stream2: ?p hasSpots ?num 
+
+Filter Distance(?g1, ?g2)<"1km"
+
+Filter ?num>10
+
+}
+
+
 
