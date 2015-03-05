@@ -1,7 +1,25 @@
 # ![logical schema for the M2M applications](https://raw.githubusercontent.com/wiki/hualichenxi/ST-RDF/images/logical%20schema.png)
 
 
-## Queries
+## Experiment 1
+Compare the streaming performance of ST-RDF with other streaming RDF systems and show the throughput and scalability. 
+
+### Goal
+1. show the advantages of our streaming optimization strategies(naive system)
+2. show the performance advantages of our system  
+3. show the performance for window joins of different sizes
+4. show the scalability for increasing nodes
+
+### Design 1: single query comparison
+1. implement in single node and clusters: CQELS、E-CQELS、C-SPARQL、ETALIS
+2. data sets: our benchmark
+3. queries: our benchmark 
+
+
+### Results
+
+## Experiment 2
+Queries
 1. query the taxies(bus、people、friends) within a region
 
 2. query the average of AQI/PM2.5 within a region
