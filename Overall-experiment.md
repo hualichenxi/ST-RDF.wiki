@@ -2,23 +2,42 @@
 
 
 ## Experiment 1
-Compare the streaming performance of ST-RDF with other streaming RDF systems and show the throughput and scalability. 
+Compare the streaming performance of ST-RDF with other streaming RDF systems
 
 ### Goal
-1. show the advantages of our streaming optimization strategies(naive system)
-2. show the performance advantages of our system  
-3. show the performance for window joins of different sizes
-4. show the scalability for increasing nodes
+show the advantages of our streaming system in performance and scalability 
+with varied data and varied nodes
 
 ### Design 1: single query comparison
 1. implement in single node and clusters: CQELS、E-CQELS、C-SPARQL、ETALIS
 2. data sets: our benchmark
-3. queries: our benchmark 
+3. queries: our benchmark(not include spatial query) 
+
+### Results
+
+
+## Experiment 2
+We evaluate the throughout for different operators in the ST-RDF with varied nodes.
+
+### Goal
+1. show the throughout of operators
+2. show the scalability of operators
+
+### Design 2: operators
+1. triple matching operator with 10k,100k... concurrent triple patterns: this is the basic function for streaming query
+2. spatial range query operator with 10k, 100k... concurrent spatial within queries: this is the basic
+function for spatial query.
+3. 
 
 
 ### Results
 
-## Experiment 2
+
+
+
+
+
+
 Queries
 1. query the taxies(bus、people、friends) within a region
 
