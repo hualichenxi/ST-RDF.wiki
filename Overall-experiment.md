@@ -10,8 +10,17 @@ with varied data and varied nodes
 
 ### Design 1: single query comparison
 1. implement in single node and clusters: CQELS、E-CQELS、C-SPARQL、ETALIS
-2. data sets: our benchmark
-3. queries: our benchmark(not include spatial query) 
+2. data sets: our benchmark+auxiliary data
+
+###Queries  
+1. Query a bus's location by giving the name.  
+2. Query the name and location for the PM2.5 sensors having a value >= 100
+3. Notify two people when they reach the nearby locations 
+4. Notify two people when their friends and they reach the same locations
+5. Query the taxis that is in the same location with a given people 
+
+
+
 
 ### Results
 
