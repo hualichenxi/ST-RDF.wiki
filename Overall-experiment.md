@@ -14,10 +14,10 @@ with varied data and varied nodes
 
 ###Queries  A
 Q1. Query a bus's location by giving the name.  
-Q2. Query the name and location for the PM2.5 sensors having a value >= 100
-Q3. Notify two people when they reach the nearby locations 
-Q4. Notify two people when their friends and they reach the same locations
-Q5. Query the taxis that is in the same locations with a given people 
+Q2. Query the name and location for the PM2.5 sensors having a value >= 100  
+Q3. Notify two people when they reach the nearby locations   
+Q4. Notify two people when their friends and they reach the same locations  
+Q5. Query the taxis that is in the same locations with a given people   
 
 ### Results
 
