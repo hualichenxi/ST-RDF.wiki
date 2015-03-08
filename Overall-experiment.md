@@ -55,6 +55,7 @@ We evaluate the throughout for different basic operators in the ST-RDF with vari
 
 
 Queries  
+
 1. query the taxies(bus、people、friends) within a region
 
 2. query the average of AQI/PM2.5 within a region
