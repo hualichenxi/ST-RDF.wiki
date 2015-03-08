@@ -9,7 +9,7 @@ show the advantages of our streaming system in performance and scalability
 with varied data and varied nodes
 
 ### Design 1: single query comparison
-1. implement in single node and clusters: CQELS、E-CQELS、C-SPARQL、ETALIS
+1. implement in single node and clusters: CQELS、E-CQELS、C-SPARQL、ETALIS、JTALIS
 2. data sets: our benchmark+auxiliary data
 
 ###Queries  A
