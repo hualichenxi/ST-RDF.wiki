@@ -48,25 +48,17 @@ Q6: Count the number of taxis in the last 60 seconds.
 
 
 ## Experiment 3
+In the experiment, we give some common application scenarios of ST-RDF in the M2M background. 
 We evaluate the throughout for different basic operators in the ST-RDF with varied nodes.
 
 ### Goal
 1. show the throughout of operators
 2. show the scalability of operators
 
-### Design 2: operators
-1. triple matching operator with 10k,100k... concurrent triple patterns: this is the basic function for streaming query
-2. spatial range query operator with 10k, 100k... concurrent spatial within queries: this is the basic function for spatial query.
-3. binary join: streaming+static
-4. spatial binary join: streaming+static(Q4)
-5. spatial binary join: streaming1+streaming2(Q3)
-6. Aggregation 
+### Design 3  
+### Queries C
 
-### Results
-
-Queries  
-
-1. query the taxies(bus、people、friends) within a region
+1. query the people(bus、taxis) within a region
 
 2. query the average of AQI/PM2.5 within a region
 
@@ -75,6 +67,10 @@ Queries
 4. query the parks/res near a people
 
 5. query the parking lots/available bikes near a car/people
+
+### Results
+
+
 
 Query1:
 
