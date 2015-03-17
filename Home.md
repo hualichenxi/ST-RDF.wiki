@@ -3,17 +3,11 @@
 1. Efficient semantic processing engines for M2M applications
 
 ### Publishing Targets:
-               Con                                         Deadline                      Notification
-1. International Semantic Web Conference	            5月初	                     7月初
-2. International Conference on Semantic Web and Web Services	June 5	                    June 14
-3. IEEE/WIC/ACM International Conference on Web Intelligence and Intelligent Agent Technology	Apr 15	7月初
-4. IEEE World Forum on Internet of Things	            Oct 11	                     Nov 30
-5. IEEE International Conference on Internet of Things	    April 23	                     May 31
-6. International Conference on Information Processing in Sensor Networks October 20	     January              
-7. IEEE International Conference on Mobile Ad-hoc and Sensor Systems	May 2nd	             July 21
-8. International Conference on Web Intelligence, Mining and Semantics	Mar 24	             Apr 27
-9. European Semantic Web Conference	                    Jan 19	                     Mar 9
-
+1. IEEE World Forum on Internet of Things(6月15日)
+2. IEEE International Conference on Internet of Things（5月4日）
+3. International Semantic Web Conference（4月30日）
+4. IEEE/WIC/ACM International Conference on Web Intelligence and Intelligent Agent Technology(4月15日)
+5. International Conference on Information Processing in Sensor Networks（10月）
 # Overview
 ## Motivation
 
