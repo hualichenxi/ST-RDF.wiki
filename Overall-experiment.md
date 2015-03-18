@@ -37,12 +37,12 @@ We evaluate the throughout for different basic operators in the ST-RDF with vari
 6. Aggregation 
 
 ### Queries B
-Q1: Given the id, query the GPS of numbers of people  
-Q2: Query the taxis within numbers of regions  
+Q1: Given someone's id, query his GPS
+Q2: Query the people within some region  
 Q3: Query the name and GPS of numbers of taxi drivers  
 Q4: Query the restaurants near a people  
 Q5: Query the taxis near a people  
-Q6: Count the number of taxis in the last 60 seconds.  
+Q6: Query the average value for a specific sensor  
 
 ### Results
 
