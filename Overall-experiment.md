@@ -39,7 +39,7 @@ We evaluate the throughout for different basic operators in the ST-RDF with vari
 ### Queries B  
 Q1: Given someone's id, query his GPS  
 Q2: Given a region, query the people within the region    
-Q3: Given a Bus, query its GPS and driver's name     
+Q3: Query buses's GPS and their driver     
 Q4: Given a people, query his nearby restaurants    
 Q5: Given a people, query his nearby taxies    
 Q6: Given a sensor, query the average value for the sensor    
