@@ -36,13 +36,13 @@ We evaluate the throughout for different basic operators in the ST-RDF with vari
 5. spatial binary join: streaming1+streaming2(Q3)
 6. Aggregation 
 
-### Queries B
-Q1: Given someone's id, query his GPS
-Q2: Query the people within some region  
-Q3: Query the name and GPS of numbers of taxi drivers  
-Q4: Query the restaurants near a people  
-Q5: Query the taxis near a people  
-Q6: Query the average value for a specific sensor  
+### Queries B  
+Q1: Given someone's id, query his GPS  
+Q2: Given a region, query the people within the region    
+Q3: Given a Bus, query its GPS and driver's name     
+Q4: Given a people, query his nearby restaurants    
+Q5: Given a people, query his nearby taxies    
+Q6: Given a sensor, query the average value for the sensor    
 
 ### Results
 
