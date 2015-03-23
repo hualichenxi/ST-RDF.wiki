@@ -1,14 +1,13 @@
 # Basic Info
 ### Candidate Titles:
-1. Efficient semantic processing engines for M2M applications
+1. Efficient semantic processing engines for IOT applications
 
 ### Publishing Targets:
 1. IEEE International Conference on Internet of Things（5月4日）  
 2. IEEE World Forum on Internet of Things(6月15日)
-3. International Semantic Web Conference（4月30日）
-4. IEEE/WIC/ACM International Conference on Web Intelligence and Intelligent Agent Technology(4月15日)
-5. International Conference on Information Processing in Sensor Networks（10月）
-
+3. International Conference on Information Processing in Sensor Networks（10月）
+4. International Semantic Web Conference（4月30日）
+5. IEEE/WIC/ACM International Conference on Web Intelligence and Intelligent Agent Technology(4月15日)
 # Overview
 ## Motivation
 
